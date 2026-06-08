@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanrio Dream | 新闻资讯</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top-lace"></div>
+<header class="site-header">
+    <div class="nav-wrap">
+        <a class="logo" href="index.html"><span>Sanrio</span><em>Dream</em></a>
+        <nav class="nav">
+            <a href="index.html">首页</a>
+            <a href="characters.html">角色介绍</a>
+            <a href="shop.html">产品中心</a>
+            <a href="news.html">新闻资讯</a>
+            <a href="about.html">关于我们</a>
+        </nav>
+        <button class="search-btn" aria-label="search">⌕</button>
+    </div>
+</header>
+<main>
+    <section class="page-banner news-banner">
+        <img src="images/banner_news.jpg" alt="三丽鸥新闻资讯">
+        <div><p>甜蜜消息与活动公告</p><h1>新闻资讯</h1></div>
+    </section>
+    <section class="section">
+        <div class="tabs news-tabs" data-news-tabs>
+            <button class="active" data-filter="all">全部资讯</button>
+            <button data-filter="new">新品发布</button>
+            <button data-filter="event">活动公告</button>
+            <button data-filter="media">媒体报道</button>
+        </div>
+        <div class="news-list">
+            <article class="wide-news" data-kind="event"><img src="images/news1.jpg" alt="主题馆"><div><h2>三丽鸥主题馆全新开幕！</h2><p>全新主题馆正式开放，粉色场景、限定餐点与角色合影区同步登场，一起开启春日回忆。</p><time>2026.05.20</time><a class="soft-btn" href="about.html">查看详情</a></div></article>
+            <article class="wide-news" data-kind="new"><img src="images/news2.jpg" alt="大耳狗新品"><div><h2>Cinnamoroll 新系列甜梦上线</h2><p>全新蓝白系列围绕云朵、奶泡和轻柔睡眠展开，包含抱枕、杯具与文具。</p><time>2026.05.15</time><a class="soft-btn" href="shop.html">立即浏览</a></div></article>
+            <article class="wide-news" data-kind="media"><img src="images/news3.jpg" alt="巡回图集"><div><h2>Sanrio characters 快闪巡回图集</h2><p>把城市中的粉色角落集合起来，更多精彩活动现场持续更新。</p><time>2026.05.10</time><a class="soft-btn" href="characters.html">查看更多</a></div></article>
+            <article class="wide-news" data-kind="new"><img src="images/news4.jpg" alt="美乐蒂周年"><div><h2>My Melody 50 周年特别企划</h2><p>粉色回忆铺展开来，限定周边与主题陈列陆续公开。</p><time>2026.04.28</time><a class="soft-btn" href="shop.html">预约提醒</a></div></article>
+            <article class="wide-news" data-kind="event"><img src="images/news5.jpg" alt="库洛米派对"><div><h2>Kuromi 酷乐派对即将开启</h2><p>紫黑色派对空间、角色拍照点和限定小物将带来甜酷体验。</p><time>2026.04.20</time><a class="soft-btn" href="about.html">加入名单</a></div></article>
+            <article class="wide-news" data-kind="media"><img src="images/news6.jpg" alt="快闪店"><div><h2>春日快闪店城市站公开</h2><p>多座城市将设置限定打卡墙、主题印章和新品展示区。</p><time>2026.04.12</time><a class="soft-btn" href="about.html">查看城市</a></div></article>
+        </div>
+    </section>
+    <section class="section narrow schedule-section">
+        <div><h2>活动日历</h2><p>以粉色时间轴整理近期活动，方便提前安排打卡路线。</p></div>
+        <table>
+            <tr><th>日期</th><th>活动</th><th>类型</th></tr>
+            <tr><td>05.20</td><td>主题馆开幕纪念日</td><td>线下活动</td></tr>
+            <tr><td>05.28</td><td>新品直播展示</td><td>新品发布</td></tr>
+            <tr><td>06.01</td><td>儿童节角色见面会</td><td>互动体验</td></tr>
+        </table>
+    </section>
+    <section class="section narrow newsletter">
+        <h2>订阅甜蜜消息</h2>
+        <form class="form-check"><input type="email" name="email" placeholder="输入邮箱接收最新活动"><button class="pill-btn" type="submit">立即订阅</button><span class="form-msg"></span></form>
+    </section>
+</main><footer class="site-footer">
+    <div class="footer-inner">
+        <a class="footer-logo" href="index.html">Sanrio</a>
+        <div class="footer-links">
+            <a href="index.html">首页</a>
+            <a href="characters.html">角色介绍</a>
+            <a href="shop.html">产品中心</a>
+            <a href="news.html">新闻资讯</a>
+            <a href="about.html">关于我们</a>
+        </div>
+        <p>© 2026 SANRIO CO., LTD. All Rights Reserved.</p>
+    </div>
+</footer>
+<button class="back-top" aria-label="back top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

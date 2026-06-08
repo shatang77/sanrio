@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanrio Dream | 角色介绍</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top-lace"></div>
+<header class="site-header">
+    <div class="nav-wrap">
+        <a class="logo" href="index.html"><span>Sanrio</span><em>Dream</em></a>
+        <nav class="nav">
+            <a href="index.html">首页</a>
+            <a href="characters.html">角色介绍</a>
+            <a href="shop.html">产品中心</a>
+            <a href="news.html">新闻资讯</a>
+            <a href="about.html">关于我们</a>
+        </nav>
+        <button class="search-btn" aria-label="search">⌕</button>
+    </div>
+</header>
+<main>
+    <section class="page-banner characters-banner">
+        <img src="images/banner_characters.jpg" alt="三丽鸥角色介绍">
+        <div><p>可爱朋友们的秘密档案</p><h1>角色介绍</h1></div>
+    </section>
+    <section class="section">
+        <div class="tabs" data-tabs>
+            <button class="active" data-filter="all">全部</button>
+            <button data-filter="gentle">人气角色</button>
+            <button data-filter="sweet">可爱萌宠</button>
+            <button data-filter="cool">酷感系列</button>
+        </div>
+        <div class="feature-list">
+            <article id="hello-kitty" class="profile-card" data-kind="gentle"><img src="images/char_hello_kitty.jpg" alt="Hello Kitty"><div><h2>Hello Kitty</h2><p>Hello Kitty 出生在伦敦郊外，开朗、亲切，喜欢烘焙饼干，也喜欢和朋友一起分享小小惊喜。她的蝴蝶结是全站最醒目的视觉符号。</p><button class="soft-btn detail-trigger" data-title="Hello Kitty" data-text="她代表明亮、友善和分享，是三丽鸥世界里最具代表性的角色。">了解更多</button></div></article>
+            <article id="my-melody" class="profile-card pink" data-kind="sweet"><img src="images/char_my_melody.jpg" alt="My Melody"><div><h2>My Melody</h2><p>My Melody 总戴着粉色头巾，温柔又认真。她喜欢和家人一起烤饼干，也擅长把平凡时刻变得像香甜下午茶。</p><button class="soft-btn detail-trigger" data-title="My Melody" data-text="柔软粉色、草莓甜点和真诚陪伴，是她最有辨识度的气质。">了解更多</button></div></article>
+            <article id="kuromi" class="profile-card purple" data-kind="cool"><img src="images/char_kuromi.jpg" alt="Kuromi"><div><h2>Kuromi</h2><p>Kuromi 看起来有一点小叛逆，内心却直率又可爱。黑紫配色、骷髅头帽子和俏皮表情让她拥有独特人气。</p><button class="soft-btn detail-trigger" data-title="Kuromi" data-text="她适合更有个性的穿搭、文具和派对风格，是甜酷氛围的代表。">了解更多</button></div></article>
+            <article id="cinnamoroll" class="profile-card blue" data-kind="gentle"><img src="images/char_cinnamoroll.jpg" alt="Cinnamoroll"><div><h2>Cinnamoroll</h2><p>Cinnamoroll 有大大的耳朵和卷卷尾巴，像云朵一样轻盈。蓝白配色让他总带着天空、奶泡和清风的感觉。</p><button class="soft-btn detail-trigger" data-title="Cinnamoroll" data-text="清爽、治愈、轻飘飘，是适合夏日和睡眠系列的角色气质。">了解更多</button></div></article>
+            <article id="pompompurin" class="profile-card yellow" data-kind="sweet"><img src="images/char_pompompurin.jpg" alt="Pompompurin"><div><h2>Pompompurin</h2><p>Pompompurin 是戴贝雷帽的金黄色小狗，喜欢布丁、午睡和朋友聚会。暖黄色让页面气氛变得松弛又亲切。</p><button class="soft-btn detail-trigger" data-title="Pompompurin" data-text="他的视觉关键词是柔软、奶油、点心和慢悠悠的幸福感。">了解更多</button></div></article>
+        </div>
+    </section>
+    <section class="section narrow split-section">
+        <div class="detail-panel"><h2 id="detail-title">Hello Kitty</h2><p id="detail-text">点击角色卡片中的按钮，可以切换这里的角色小档案。</p></div>
+        <div class="trait-grid">
+            <div><b>粉色蝴蝶结</b><p>作为视觉锚点出现在按钮、标题和卡片角标中。</p></div>
+            <div><b>云朵留白</b><p>背景使用大面积柔和渐变和淡淡星光，保持轻盈。</p></div>
+            <div><b>角色色彩</b><p>每个角色对应专属色，让页面在统一中有变化。</p></div>
+            <div><b>贴纸元素</b><p>心形、星星、圆点和邮票边框营造收藏感。</p></div>
+        </div>
+    </section>
+</main><footer class="site-footer">
+    <div class="footer-inner">
+        <a class="footer-logo" href="index.html">Sanrio</a>
+        <div class="footer-links">
+            <a href="index.html">首页</a>
+            <a href="characters.html">角色介绍</a>
+            <a href="shop.html">产品中心</a>
+            <a href="news.html">新闻资讯</a>
+            <a href="about.html">关于我们</a>
+        </div>
+        <p>© 2026 SANRIO CO., LTD. All Rights Reserved.</p>
+    </div>
+</footer>
+<button class="back-top" aria-label="back top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
